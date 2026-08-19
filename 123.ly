@@ -1,42 +1,17 @@
 \version "2.22.0"
-
 \header {
-  title = "79 Electrons of Gold (Au) - Orbital Rotation"
-  subtitle = "Динамический перелив: волновое вращение электронов вокруг ядра"
-  composer = "Авторская методика"
+  title = "Inconel 718 (Atomic Mass Tempo)"
+  subtitle = "Физический темп: 59 BPM (на основе средней атомной массы 58.61 amv)"
 }
-
 \score {
-  \new Staff \with {
-    \override StaffSymbol.line-count = #6
-  } {
-    \clef treble
-    \time 4/4
-    \tempo 4 = 85
+  \new Staff \with { \override StaffSymbol.line-count = #6 } {
+    \clef treble \time 4/4 
+    \tempo 4 = 59 % Замедленный ракетный темп
     
-    % Ноты строго на 6 линиях: e' (1), g' (2), b' (3), d'' (4), f'' (5), a'' (6)
-    % Электроны закручиваются в космические спирали и переливы
-    
-    % --- Вихрь 1: Внутреннее вращение (Слои K, L, M) ---
-    e'8 g' b' g'  e' g' b' g' |
-    e'8 g' b' g'  e' g' b' g' |
-    e'8 g' |
-    
-    % --- Вихрь 2: Выход на средние орбиты (Слой N — самый плотный, 32 электрона) ---
-    b'8 d'' f'' d''  b' d'' f'' d'' |
-    b'8 d'' f'' d''  b' d'' f'' d'' |
-    b'8 d'' f'' d''  b' d'' f'' d'' |
-    b'8 d'' f'' d''  b' d'' f'' d'' |
-    
-    % --- Вихрь 3: Внешние переливы и пассаж по всем 6 орбитам сразу ---
-    e'8 g' b' d''  f'' a'' f'' d'' |
-    b'8 g' e' g'  b' d'' f'' a'' |
-    f''8 d'' b' g' |
-    
-    % --- Финальный 79-й электрон (Валентный слой P, 6-я линия) ---
-    % Одинокая протяженная нота на самом краю атома
-    a''1^\markup { \bold "79th Electron (6s1)" } \bar "|."
+    <e' g' b'>4-> <g' b' d''>-> <e' b' d''>8 <g' b'> <e' g' d''>4 |
+    <e' g' b' d''>4-> <b' d''>8 <e' g'> <g' b' d''>2 |
+    <e' f''>8 <g' b'> <d'' f''> <e' g'> <b' d'' f''>4-> <e' g' b'>8 d'' |
+    <e' g' b' d''>16 <g' b' d'' f''>8. <e' g' b'>4-> <b' d'' f''>1 \bar "|."
   }
-  \layout { }
-  \midi { }
+  \layout { } \midi { }
 }
